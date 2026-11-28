@@ -1,0 +1,15 @@
+If:
+    PathMatch: .*\.h$
+CompileFlags:
+    Add:
+        - "-std=c11"
+        - "-Wall"
+        - "-Wextra"
+        - "-Iinclude"
+        - "-xc"
+    Remove:
+        - "-fconserve-space"
+
+Diagnostics:
+    UnusedIncludes: Strict
+    MissingIncludes: Strict
